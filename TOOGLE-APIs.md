@@ -50,7 +50,9 @@ Code: 200 - Returns the toggle informed by Id
 Code: 400 - If id is null or not found
 Code: 401 - Unauthorized Access
 ```
-** PUT /api/Toggle/{id}** - Update the toggle informed by Id
+
+* **PUT /api/Toggle/{id}** - Update the toggle informed by Id
+
 ```
 Sample request:
 
@@ -67,7 +69,8 @@ Code: 200 - Sucess
 Code: 400 - If the version or name is null
 ```
 
-** DELETE /api/Toggle/{id}** - Delete the toggle
+* **DELETE /api/Toggle/{id}** - Delete the toggle
+
 This one are omitted on swagger to demonstrate how to hiding APIs.
 In the code you can se the option `[ApiExplorerSettings(IgnoreApi = true)]` above them
 
