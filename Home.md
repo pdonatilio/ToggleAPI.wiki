@@ -6,4 +6,4 @@ Where you can find all information about the API examples.
 
 [Services API Pages](https://github.com/pdonatilio/ToggleAPI/wiki/SERVICE-APIs)
 
-[Toggles API Pages](https://github.com/pdonatilio/ToggleAPI/wiki/TOGGLES-APIs)
+[Toggles API Pages](https://github.com/pdonatilio/ToggleAPI/wiki/TOOGLE-APIs)
